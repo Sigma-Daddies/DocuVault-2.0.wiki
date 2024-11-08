@@ -19,7 +19,6 @@
 - The Dashboard was established.
 - Profile button on the dashboard was functionable.
 - Audit button on the dashboard leads to Audit Trail Page.
-- Users button on the dashboard leads to Manage Page.
 - User accounts was presented with their corresponding status.
 - Admin can Lock or Unlock users through the corresponding button.
 - Totality of the Admin Page User Interface is functional.
