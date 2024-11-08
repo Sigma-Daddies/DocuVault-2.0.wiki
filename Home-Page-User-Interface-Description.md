@@ -1,12 +1,17 @@
-#Home Page User Interface Overview
-##Task Summary
+# Home Page User Interface Overview
+## Task Summary
 
-Task Name: Figma Design - Home Page[#16]
-Task Assignee: Jan Paul Andre Victoria
-Iteration: First Iteration
-Date Started: November 6, 2024
-Date Ended: November 7, 2024
-Brief Description: 
+**Task Name**: Figma Design - Home Page[#16]
+
+**Task Assignee**: Jan Paul Andre Victoria
+
+**Iteration**: First Iteration
+
+**Date Started**: November 6, 2024
+
+**Date Ended**: November 7, 2024
+
+**Brief Description**: 
 - Clean design with no redundancies.
 - Welcome message was presented.
 - Color theme was well-established.
