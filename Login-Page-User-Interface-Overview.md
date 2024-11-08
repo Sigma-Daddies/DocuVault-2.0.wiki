@@ -2,10 +2,15 @@
 ## Task Summary
 
 Task Name: Figma Design - Login[#1]
+
 Task Assignee: Jan Paul Andre Victoria
+
 Iteration: First Iteration
+
 Date Started: November 6, 2024
+
 Date Ended: November 7, 2024
+
 Brief Description: 
 - Clean design with no redundancies.
 - "DocuVault" logo is presented clearly.
