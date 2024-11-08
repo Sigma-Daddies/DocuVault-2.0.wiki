@@ -1,4 +1,4 @@
-# Home Page User Interface Overview
+# Sign Up Page User Interface Overview
 ## Task Summary
 
 **Task Name**: Figma Design - Sign Up [#14]
@@ -21,4 +21,4 @@
 - The user will be able to sign in through the Sign In button.
 - The user will not be able to sign in if the entered Email was not valid and/or the passwords entered did not match.
 - Back to login button leads back to the Login Page.
-- Totality of the Sign Up Page User Interface was functional.
+- Totality of the Sign Up Page User Interface is functional.
