@@ -1,7 +1,7 @@
 # User Page Backend Functionality Description
 ## Task Summary
 
-**Task Name**:Backend - UserPage [#61]
+**Task Name**: Backend - UserPage [#61]
 
 **Task Assignee**: Rayver Punzalan
 
