@@ -23,10 +23,12 @@
 **Business Logic Layer (Services):**
 - IIdentityService: Handles user authentication and registration logic.
 - IUserService: Manages user operations (fetch by ID, fetch roles, etc.).
+
 **Entities**
 - User: Represents a user with properties like id, email, and password.
 - User Role: Represents roles ("admin", "guest").
 - LoginResult: Encapsulates a user's login result, including username and roles.
+
 **UI Integration:**
 - Helper Class: Provides static instances of IIdentityService and IUserService.
 - MainForm.cs: Implements a UI event, such as LoginButtonClick, to call IdentityService.Login.
