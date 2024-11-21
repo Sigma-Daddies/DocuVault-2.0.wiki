@@ -20,6 +20,7 @@
 **Data Access Layer (Repositories):**
 - IUserRepository: Interface for retrieving user data.
 - IUserRoleRepository: Abstracts user role management.
+
 **Business Logic Layer (Services):**
 - IIdentityService: Handles user authentication and registration logic.
 - IUserService: Manages user operations (fetch by ID, fetch roles, etc.).
