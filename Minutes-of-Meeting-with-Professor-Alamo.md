@@ -17,28 +17,28 @@
 
 ### **Key Components**:
 
-**Data Access Layer (Repositories):**
-- IUserRepository: Interface for retrieving user data.
-- IUserRoleRepository: Abstracts user role management.
+> **Data Access Layer (Repositories):**
+> - IUserRepository: Interface for retrieving user data.
+> - IUserRoleRepository: Abstracts user role management.
 
-**Business Logic Layer (Services):**
-- IIdentityService: Handles user authentication and registration logic.
-- IUserService: Manages user operations (fetch by ID, fetch roles, etc.).
+> **Business Logic Layer (Services):**
+> - IIdentityService: Handles user authentication and registration logic.
+> - IUserService: Manages user operations (fetch by ID, fetch roles, etc.).
 
-**Entities**
-- User: Represents a user with properties like id, email, and password.
-- User Role: Represents roles ("admin", "guest").
-- LoginResult: Encapsulates a user's login result, including username and roles.
+> **Entities**
+> - User: Represents a user with properties like id, email, and password.
+> - User Role: Represents roles ("admin", "guest").
+> - LoginResult: Encapsulates a user's login result, including username and roles.
 
-**UI Integration:**
-- Helper Class: Provides static instances of IIdentityService and IUserService.
-- MainForm.cs: Implements a UI event, such as LoginButtonClick, to call IdentityService.Login.
+> **UI Integration:**
+> - Helper Class: Provides static instances of IIdentityService and IUserService.
+> - MainForm.cs: Implements a UI event, such as LoginButtonClick, to call IdentityService.Login.
 
 ### **Functionalities:**
-- Authentication.
-- Role Management.
-- Mocking for Testing.
-- Separation of Concerns.
+> - Authentication.
+> - Role Management.
+> - Mocking for Testing.
+> - Separation of Concerns.
 
 ### **Key Takeaways:**
 - Scalable Design: The system is designed to easily swap out repositories (e.g., from in-memory to PHP or database-backed).
