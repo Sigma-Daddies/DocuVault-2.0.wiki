@@ -8,6 +8,7 @@ Made various changes on the User Interface and Back End development.
 - Front End: Jan Paul Andre Victoria, Karl Nathan Rosales, Kristoffer Ryan Caoagdan.
 - Back End: Jan Paul Andre Victoria, Karl Nathan Rosales, Rayver Punzalan, Brave John Osio.
 - Documentation (WIKI): Brave John M. Osio.
+- Special thanks to: Mentor Nino Francisco Alamo.
 
 
 **Notable Changes**:
