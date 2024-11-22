@@ -23,4 +23,4 @@
 - Separated the function to register a new user from the Btn_Register_Click
 - Made a new function to register a new user and put it in the UserService.cs
 
-### **However, to implement the new suggested structure that was discussed with a meeting with Mentor Alamo, some of this changes was deemed invalid.**
+### **However, to implement the new suggested structure that was discussed with a meeting with Mentor Alamo, some of this changes was deemed invalid to make way for future developments.**
