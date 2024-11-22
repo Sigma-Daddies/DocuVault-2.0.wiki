@@ -1,7 +1,7 @@
 # Sprint 3 Backend Progress Report
 ## Task Summary
 
-**Task Name**: DocuVault 2.0 folder file structure modifications [#67], Back End - Access Database connection modification [#69]
+**Task Names**: DocuVault 2.0 folder file structure modifications [#67], Back End - Access Database connection modification [#69]
 
 **Task Assignee**: Karl Nathan Rosales
 
