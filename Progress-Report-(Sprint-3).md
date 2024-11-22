@@ -1,4 +1,4 @@
-# Progress Report (Sprint 2)
+# Progress Report (Sprint 3)
 ## Task Summary
 
 Made various changes on the User Interface and Back End development.
