@@ -11,9 +11,6 @@
 
 **Date Ended**: November 17, 2024
 
-**Brief Description**: 
-- Made the connection a reusable class to the access (MS Access) database it's own class in the 'Data' folder instead making separate connections in 2 classes in the Register  page and Login page
-
 **File/Code Structure Modification:**
 
 - Made a 'Services' folder to contain the functions of each page/section
