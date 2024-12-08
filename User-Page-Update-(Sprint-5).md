@@ -9,6 +9,8 @@
 
 **Iteration**: Fifth Iteration
 
+**Approved By**: Jan Paul Andre Victoria
+
 **Date Started**: December 2, 2024
 
 **Date Ended**: December 5, 2024
