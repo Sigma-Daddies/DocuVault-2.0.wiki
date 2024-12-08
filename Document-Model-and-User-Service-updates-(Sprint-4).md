@@ -1,7 +1,7 @@
 # Document Model and User Service updates (Sprint 4)
 ## Task Summary
 
-**Task Name**: Backend - Dashboard parameter changes [#85], LoginPage function changes [#86], Mainwindow adjustments [#87].
+**Task Name**: Backend - 'Document' model [#88], UserService function adjustments [#89].
 
 **Task Assignee**: Karl Nathan Rosales
 
@@ -14,10 +14,12 @@
 **Date Ended**: December 3, 2024
 
 **Brief Description**: 
-- Dashboard parameter changes.
-> - Removed old parameters.
-> - Passed in new parameters, that contain current user information.
-- Login Page function changes.
-> - Used new functions that were implemented in the UserService.
-- Main Window adjustments.
-> - Passed individual user details to ManagePage constructor.
+- Creation of 'Document' model.
+- UserService function adjustments.
+> - Added properties to store the currently logged in user and it's details.
+> - Added a new method to authenticate a user called 'Login'.
+> - Passed IsAuthenticated in the 'Login' method.
+> - Added GetLoggedInUserDetails method.
+> - Added GetLoggedInUserId method.
+> - Added GetLoggedInUserEmail method.
+> - Added GetIsAdministrator method.
