@@ -17,7 +17,7 @@
 - Dashboard parameter changes.
 > - Removed old parameters.
 > - Passed in new parameters, that contain current user information.
-- LoginPage function changes.
+- Login Page function changes.
 > - Used new functions that were implemented in the UserService.
-- Mainwindow adjustments.
+- Main Window adjustments.
 > - Passed individual user details to ManagePage constructor.
