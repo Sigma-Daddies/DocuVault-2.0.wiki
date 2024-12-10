@@ -10,7 +10,7 @@
 **Date Ended**: December 8, 2024
 
 **Brief Description**: 
-- Implemented QA sheets to manage and regulate Pull Requests approval.
+- Implemented QA sheets to manage and regulate Pull Requests approval formally.
 - Presents standards to be followed.
 - Presents textual results.
 
